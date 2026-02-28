@@ -1,0 +1,2 @@
+# AI-Powered-Smart-Interview-Preparation-Platform-MERN-Stack-OpenAI-API
+Developed an AI-powered interview preparation platform with real-time AI-driven feedback for technical, HR, and behavioral mock interviews. Built secure authentication, RESTful APIs, and database management using Node.js, Express, MongoDB, JWT, and bcrypt. Integrated OpenAI GPT for personalized feedback and performance scoring. 
